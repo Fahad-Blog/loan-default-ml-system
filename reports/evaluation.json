@@ -1,0 +1,51 @@
+{
+  "threshold_used": 0.09209223847019123,
+  "prevalence_test": 0.1161266741508498,
+  "models": {
+    "dummy_prior": {
+      "pr_auc": 0.1161266741508498,
+      "roc_auc": 0.5,
+      "f1_macro": 0.10404434983976983,
+      "recall_at_prec_30": 0.0,
+      "recall_at_thr": 1.0,
+      "brier": 0.10264126970407257,
+      "expected_cost_per_loan": 441.9366629245751,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 33855,
+        "fn": 0,
+        "tp": 4448
+      }
+    },
+    "heuristic_scorecard": {
+      "pr_auc": 0.1599509564333052,
+      "roc_auc": 0.61064262236644,
+      "f1_macro": 0.3129597373419264,
+      "recall_at_prec_30": 0.006070143884892087,
+      "recall_at_thr": 0.8590377697841727,
+      "brier": 0.10066916874179929,
+      "expected_cost_per_loan": 411.89985118659115,
+      "confusion_matrix": {
+        "tn": 8571,
+        "fp": 25284,
+        "fn": 627,
+        "tp": 3821
+      }
+    },
+    "lr_l1": {
+      "pr_auc": 0.3394874577860243,
+      "roc_auc": 0.7659463257927109,
+      "f1_macro": 0.5275210588942784,
+      "recall_at_prec_30": 0.5314748201438849,
+      "recall_at_thr": 0.7857464028776978,
+      "brier": 0.08997270459459918,
+      "expected_cost_per_loan": 303.69683836775187,
+      "confusion_matrix": {
+        "tn": 20120,
+        "fp": 13735,
+        "fn": 953,
+        "tp": 3495
+      }
+    }
+  }
+}
